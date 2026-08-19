@@ -202,7 +202,7 @@ return (
 
         <h1>🎉 Happy Birthday</h1>
 
-        <h2>❤️ Janu ❤️</h2>
+        <h2>❤️ Mankuu... ❤️</h2>
 
         <p>
           🌙 Every star reminds me of you

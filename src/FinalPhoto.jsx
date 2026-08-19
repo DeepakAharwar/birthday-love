@@ -1,7 +1,7 @@
+
 import { useEffect, useState } from "react";
 import "./FinalPhoto.css";
 import photo15 from "./assets/photo15.png";
-
 
 
 export default function FinalPhoto() {
@@ -20,26 +20,27 @@ export default function FinalPhoto() {
     <div className="final-container">
 
       <img
-  src={photo15}
-  alt="Our Memory"
-  className="final-photo"
-/>
+        src={photo15}
+        alt="Our Memory"
+        className="final-photo"
+      />
+
       {showMessage && (
         <div className="overlay">
 
-          <h1>Thank You For Being</h1>
+          <h1>Happy Birthday Mankuu ❤️</h1>
 
-          <h2>The Most Beautiful Part</h2>
+          <h2>Mera Pyara Bachaa ❤️</h2>
 
-          <h2>Of My Life ❤️</h2>
+          <h2>You Mean So Much To Me 🥺</h2>
 
-          <p>Every moment with you</p>
+          <p>You are my favourite person</p>
 
-          <p>is a memory I'll cherish forever.</p>
+          <p>and my happiest feeling ❤️</p>
 
-          <p>No matter what happens...</p>
+          <p>Always keep smiling Mankuu...</p>
 
-          <p>I will always choose you ❤️</p>
+          <p>I will always be there for you ❤️</p>
 
           <h2>Happy Birthday Meri Jaan ❤️</h2>
 
@@ -48,12 +49,12 @@ export default function FinalPhoto() {
           <button
             onClick={() => window.location.reload()}
           >
-            Replay Our Story ❤️
+            Replay Our Memories ❤️
           </button>
 
         </div>
       )}
-
     </div>
   );
 }
+

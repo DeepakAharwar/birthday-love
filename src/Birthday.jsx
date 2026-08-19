@@ -73,7 +73,7 @@ export default function Birthday({ onNext }) {
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
         >
-          🎉 Happy Birthday Janu ❤️
+          🎉 Happy Birthday Mankuu❤️
         </motion.h2>
       )}
 

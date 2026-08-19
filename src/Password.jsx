@@ -6,7 +6,7 @@ export default function Password({ onUnlock }) {
   const [error, setError] = useState("");
 
   const checkPassword = () => {
-    if (password === "Merijanu") {
+    if (password === "Palakjii") {
       onUnlock();
     } else {
       setError("❤️ Wrong Password ❤️");

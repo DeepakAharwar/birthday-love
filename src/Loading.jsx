@@ -19,7 +19,7 @@ export default function Loading() {
         animate={{ opacity: 1 }}
         transition={{ delay: .3 }}
       >
-        Happy Birthday Janu💋😘
+        Happy Birthday Mankuu💋😘
       </motion.h1>
 
       <motion.h2
@@ -27,7 +27,7 @@ export default function Loading() {
         animate={{ opacity: 1 }}
         transition={{ delay: .8 }}
       >
-        Ummmmmaaahh 💋💋💋💋😘😘😘😘Meraa bachhaaa🤗🤗...
+        Ummmmmaaahh💋💋💋💋😘😘😘😘Meraa bachhaaa🤗🤗...
       </motion.h2>
 
       <div className="progress">

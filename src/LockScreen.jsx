@@ -30,7 +30,7 @@ export default function LockScreen({ onUnlock }) {
         animate={{ scale: 1 }}
         transition={{ delay: 0.6 }}
       >
-        💖 Janu 💖
+        💖 Babuu 💖
       </motion.h2>
 
       <motion.div

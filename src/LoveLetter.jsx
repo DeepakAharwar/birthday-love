@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import "./index.css";
 
@@ -11,94 +12,127 @@ export default function LoveLetter({ onNext }) {
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ duration: 1 }}
       >
-        <h1>💌 My Dearest Janu ❤️</h1>
+
+        <h1>💌 My Mankuu ❤️</h1>
 
         <div className="letter-content">
 
-          <p><b>Happy Birthday My Love... 🎂❤️</b></p>
-
           <p>
-            Sometimes I wonder... <br />
-            kaise ek choti si nazar poori life badal sakti hai.
+            <b>Happy Birthday Mera Pyara Bachaa... 🎂❤️</b>
           </p>
 
           <p>
-            <b>याद है...</b><br />
-            11वीं क्लास।<br />
-            हम पहली बार मिले थे।<br />
-            ना कोई बात हुई थी,<br />
-            ना कोई परिचय।<br />
-            बस आँखों ही आँखों में कुछ कनेक्शन सा महसूस हुआ।<br />
-            तब शायद हमें भी पता नहीं था कि एक दिन ये फीलिंग इतनी स्पेशल बन जाएगी।
+            Aaj ka din mere liye bhi bahut special hai...
+            kyunki aaj meri life ke sabse special insaan ka birthday hai. ❤️
           </p>
 
           <p>
-            <b>कौन जानता था...</b><br />
-            एक खामोश सी शुरुआत एक खूबसूरत प्रेम कहानी बन जाएगी। ❤️
-          </p>
-
-          <p>
-            आज भी जब उस दिन के बारे में सोचता हूं,<br />
-            तो मुस्कुराना आता है।<br />
-            कभी सोचा नहीं था कि जिस लड़की को सिर्फ दूर से देखा था,<br />
-            वो एक दिन मेरी दुनिया बन जाएगी।
-          </p>
-
-          <p>
-            You are not just my girlfriend...<br />
-            you are my peace,<br />
-            my happiness,<br />
-            my safe place. ❤️
-          </p>
-
-          <p>
-            Tumhare saath har choti si memory mere liye priceless hai.
-            Tumhari smile, tumhari baatein, tumhara gussa,
-            tumhari care... sab kuch mere dil ke bahut kareeb hai.
-          </p>
-
-          <p>
-            Life perfect ho ya na ho...
+            Mankuu...
             <br />
-            but with you, it always feels beautiful.
+            shayad main words mein kabhi explain hi nahi kar paunga
+            ki tum mere liye kitni special ho.
           </p>
 
           <p>
-            Thank you for coming into my life and making it brighter every single day.
-          </p>
-
-          <p>
-            On your birthday, bas itni si dua hai...
-          </p>
-
-          <p>
-            May God always keep you smiling, healthy and happy. ✨
-          </p>
-
-          <p>
-            Aur agar kabhi life me problems aaye,
+            Tum meri life ka woh beautiful part ho
+            jiske bina sab kuch thoda adhura sa lagta hai.
             <br />
-            to yaad rakhna...
+            Tumhari ek smile mera pura mood change kar deti hai...
+            aur tumhari ek choti si baat bhi mere dil mein reh jaati hai. ❤️
           </p>
 
           <p>
-            Main hamesha tumhare saath khada rahunga.
+            Mera Pyara Bachaa...
+            <br />
+            main bas itna chahta hoon ki tum hamesha khush raho.
+            <br />
+            Tumhari aankhon mein kabhi aansu na aaye
+            aur agar kabhi aaye bhi...
+            to unhe pochhne ke liye main tumhare paas rahun. 🥺❤️
           </p>
 
           <p>
-            No matter what happens...
+            Life mein chahe kitni bhi problems aayein,
+            kitne bhi difficult moments aayein...
+            <br />
+            bas ek baat hamesha yaad rakhna —
+            <br />
+            <b>tum kabhi akeli nahi ho.</b>
           </p>
 
           <p>
-            <b>I will always choose you. ❤️</b>
+            Main tumhare saath sirf tumhari happy moments mein nahi,
+            balki tumhare difficult days mein bhi khada rahunga.
+            <br />
+            Tumhari smile mein khush hounga
+            aur tumhari sadness mein tumhara haath pakadunga. ❤️
           </p>
 
           <p>
-            Happy Birthday Meri Jaan...
+            Mankuu...
+            <br />
+            thank you for being you.
+            <br />
+            Thank you for making my life a little more beautiful
+            just by being a part of it. ✨
           </p>
 
           <p>
-            <b>I Love You Today, Tomorrow and Forever. ❤️</b>
+            Tum mere liye sirf ek person nahi ho...
+            <br />
+            tum meri happiness ho,
+            meri peace ho,
+            meri favourite feeling ho
+            aur mere dil ka sabse khoobsurat hissa ho. ❤️
+          </p>
+
+          <p>
+            On your special day,
+            <br />
+            meri bas ek hi wish hai...
+            <br />
+            <b>
+              May you always smile,
+              may all your dreams come true
+              and may life give you every happiness you deserve. ✨
+            </b>
+          </p>
+
+          <p>
+            Aur haan...
+            <br />
+            chahe time kitna bhi badal jaaye,
+            <br />
+            meri feelings tumhare liye kabhi kam nahi hongi.
+          </p>
+
+          <p>
+            <b>
+              Mankuu,
+              <br />
+              you will always have a very special place in my heart. ❤️
+            </b>
+          </p>
+
+          <p>
+            Happy Birthday once again
+            <br />
+            <b>Mera Pyara Bachaa... 🎂🥺❤️</b>
+          </p>
+
+          <p>
+            I hope this year brings you
+            lots of smiles,
+            beautiful memories
+            and all the happiness in the world. 🌎✨
+          </p>
+
+          <p>
+            <b>
+              I Love You Mankuu...
+              <br />
+              Today, Tomorrow and Always. ❤️
+            </b>
           </p>
 
           <h2>Forever Yours ❤️</h2>
@@ -114,3 +148,4 @@ export default function LoveLetter({ onNext }) {
     </div>
   );
 }
+
